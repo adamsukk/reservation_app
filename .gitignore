@@ -1,0 +1,33 @@
+
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+
+# .NET build outputs
+backend/bin/
+backend/obj/
+
+# SQLite database
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Environment files
+frontend/.env.local
+frontend/.env.production
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
